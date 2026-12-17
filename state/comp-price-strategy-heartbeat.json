@@ -11,7 +11,7 @@
   "daily_status": {
     "attempted": false,
     "audit_passed": null,
-    "checked_at": "2026-12-17T16:29:22-06:00",
+    "checked_at": "2026-12-17T16:59:23-06:00",
     "dashboard_path": null,
     "export_path": null,
     "heartbeat_path": "/Users/ederaguirre/Claude/_Projects/comp-price-strategy/reports/heartbeat.json",
@@ -25,8 +25,8 @@
     "status": "success",
     "summary_path": null
   },
-  "generated_at": "2026-12-17T16:50:53-06:00",
-  "generated_at_utc": "2026-12-17T22:50:53+00:00",
+  "generated_at": "2026-12-17T17:20:55-06:00",
+  "generated_at_utc": "2026-12-17T23:20:55+00:00",
   "heartbeat_version": 2,
   "latest_audited_success": {
     "aborted_reason": null,
